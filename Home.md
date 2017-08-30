@@ -1,1 +1,1 @@
-# Welcome to the MotoLokalizatorMobile wiki!# 
+# Witamy na Wiki naszej aplikacji 'MotoLokalizator'!# 
