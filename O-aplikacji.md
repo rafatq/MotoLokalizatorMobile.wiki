@@ -7,4 +7,8 @@ Aplikacja MotoLokalizator jest prostą bazą ofert, które byłyby interesujące
 Krótkie, proste w dodawaniu wpisy, pewien rodzaj tweetów, widoczne przez 7 dni, a następnie automatycznie usuwane z bazy.
 
 
-[Powrót](https://github.com/rafatq/MotoLokalizatorMobile/wiki)     
+[Powrót](https://github.com/rafatq/MotoLokalizatorMobile/wiki)   
+
+[Strona Główna Aplikacji](https://github.com/rafatq/MotoLokalizatorMobile/wiki/Strona-Główna)
+
+
