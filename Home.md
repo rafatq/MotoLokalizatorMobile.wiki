@@ -9,4 +9,5 @@
 * [Pokaż Na Mapie i Nawiguj](https://github.com/rafatq/MotoLokalizatorMobile/wiki/7.-Poka%C5%BC-Na-Mapie-i-Nawiguj)
 * [O Aplikacji](https://github.com/rafatq/MotoLokalizatorMobile/wiki/8.-O-Aplikacji)
 
+[Następna](https://github.com/rafatq/MotoLokalizatorMobile/wiki/1.-MotoLokalizator)
 
