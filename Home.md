@@ -4,4 +4,3 @@
 * [Strona Główna](https://github.com/rafatq/MotoLokalizatorMobile/wiki/Strona-Główna)
 
 
-![qwe](https://zapodaj.net/3e58667efdc2f.jpg.html)
